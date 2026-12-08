@@ -3,8 +3,10 @@
 
     python3 src/icon_stats.py 32/acid-vial-fan.png ../fantasy-pixel-icons-skills-free-v003/32/electrify.png
 
-Reference skills pack (32 px): 52-60 colours, mean saturation 0.66-0.84,
-mean brightness 0.63-0.78, 38-63 % of pixels brighter than V 0.8.
+Reference packs (32 px): usually 50-60 colours (a few elements/skills icons
+use up to 167-262). Skills pack, all 32 icons: mean saturation middle half
+0.66-0.80, mean brightness middle half 0.49-0.69 (median 0.61).
+See README.md, "Tham khảo bộ icon mẫu".
 """
 import colorsys
 import statistics
