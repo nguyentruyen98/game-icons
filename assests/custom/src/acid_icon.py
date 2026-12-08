@@ -1,10 +1,16 @@
 #!/usr/bin/env python3
 """Acid-gun upgrade icons: three cylindrical glass acid vials, both ends capped
-with metal, launched together. 32x32 square, green dominant.
+with metal, launched together. 32x32 square.
+
+Style follows the acid/poison icons of the reference packs
+(alchemy:acidic-vial, alchemy:spirit-vial, elements:blight-smite):
+- a dark, desaturated teal field; light is concentrated on the subject;
+- one ramp that shifts hue with value: teal-blue shadows -> acid yellow-green highlights;
+- a second, steel ramp for the metal caps;
+- translucent glass with lit edges, acid filling the lower part, curling fumes.
 
 Same process as smg_icon.py (soft light field at 8x, gradient map, area
-downsample, ~60 colours). Unlike the bullets, the vials glow: bright acid
-inside a thin glass wall, with dark rim-lit metal caps for contrast.
+downsample, ~60 colours), except that caps are coloured from the metal ramp.
 """
 import json
 import math
@@ -15,25 +21,36 @@ from pathlib import Path
 from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from smg_icon import OUT, S, blank, render  # noqa: E402
+from smg_icon import COLORS, N, OUT, S, blank, gmap  # noqa: E402
 
 NAME = "acid-vial"
 
-# Toxic green: near-black green shadows, saturated mids, pale lime highlights
-# that stop short of white so the icon does not glare.
-GREEN = [
-    (0.00, (6, 18, 8)),
-    (0.14, (14, 44, 18)),
-    (0.28, (28, 88, 30)),
-    (0.42, (56, 138, 40)),
-    (0.56, (98, 186, 52)),
-    (0.70, (150, 222, 80)),
-    (0.84, (206, 246, 150)),
-    (1.00, (240, 255, 214)),
+# Hue shifts with value like the reference: teal shadows, green mids, acid-lime lights.
+ACID = [
+    (0.00, (6, 22, 24)),
+    (0.14, (14, 44, 46)),
+    (0.28, (30, 72, 70)),
+    (0.40, (52, 108, 92)),
+    (0.52, (66, 150, 104)),
+    (0.66, (92, 196, 118)),
+    (0.80, (150, 232, 140)),
+    (0.92, (206, 250, 186)),
+    (1.00, (236, 255, 222)),
+]
+# Cool steel for the metal caps: slightly teal-tinted greys so they sit in the
+# scene, running up to a near-white specular.
+METAL = [
+    (0.00, (10, 14, 16)),
+    (0.20, (36, 44, 48)),
+    (0.40, (72, 84, 88)),
+    (0.60, (122, 136, 138)),
+    (0.80, (178, 190, 190)),
+    (1.00, (236, 244, 242)),
 ]
 
 VIAL_LEN = 7.0     # total length in radii
 CAP_LEN = 1.7      # each metal cap, in radii
+BG = 0.3           # far vials fade toward this background value
 
 
 def fan(origin, spec):
@@ -45,19 +62,19 @@ def fan(origin, spec):
 
 # vials: (centre x, centre y, radius, axis angle, travel angle), drawn back to front.
 # Sizes differ ~2x (far 1.6 -> near 3.2) to show perspective; smaller = farther.
-# streak: speed-line angles. glow: (x, y, radius). muzzle: (x, y, radius) or None.
+# glow: (x, y, radius). splash: (x, y, radius) or None.
 LAYOUTS = {
     "-volley": {   # three vials flying in formation on a diagonal
         "vials": [(26, 5, 1.6, -30, -30), (13, 10, 2.2, -30, -30), (11, 24, 3.2, -30, -30)],
-        "streak": [-30], "glow": (16, 15, 18), "muzzle": None,
+        "glow": (16, 15, 18), "splash": None,
     },
     "-fan": {   # three vials spreading out of a splash at the lower-left corner
         "vials": fan((1, 31), [(-73, 17, 1.6), (-14, 18, 2.2), (-44, 18, 3.2)]),
-        "streak": [-72, -43, -14], "glow": (11, 21, 19), "muzzle": (2, 30, 5),
+        "glow": (11, 21, 19), "splash": (2, 30, 4),
     },
     "-tumble": {   # three vials spinning end over end while flying right
         "vials": [(25, 7, 1.6, -35, -18), (8, 11, 2.2, -70, -18), (17, 24, 3.2, 18, -18)],
-        "streak": [-18], "glow": (16, 16, 18), "muzzle": None,
+        "glow": (16, 16, 18), "splash": None,
     },
 }
 EXPORTS = list(LAYOUTS)
@@ -82,43 +99,63 @@ def mask(poly):
     return img
 
 
-def draw_vial(field, cx, cy, r, ang, rng, depth=0.0):
+def draw_vial(field, caps, cx, cy, r, ang, rng, depth=0.0):
     def tone(v):
-        """Aerial perspective: far vials (depth -> 1) lose contrast toward the mid-tone."""
-        return round(255 * (v + (0.5 - v) * 0.2 * depth))
+        """Aerial perspective: far vials (depth -> 1) fade toward the background."""
+        return round(255 * (v + (BG - v) * 0.3 * depth))
 
     half = VIAL_LEN * r / 2
     cap = CAP_LEN * r
     gx0, gx1 = -half + cap, half - cap                       # glass section
-    # Glass tube: thin wall, bright acid inside, a hot core band and a specular line.
-    wall = mask(rect(cx, cy, ang, gx0, gx1, -r, r))
-    acid = mask(rect(cx, cy, ang, gx0 + 0.45, gx1 - 0.45, -r + 0.6, r - 0.6))
-    core = mask(rect(cx, cy, ang, gx0 + 0.4, gx1 - 0.4, -r * 0.25, r * 0.3))
-    spec = mask(rect(cx, cy, ang, gx0 + 0.6, gx1 - 0.8, -r + 0.6, -r + 0.6 + max(0.5, r * 0.22)))
-    field.paste(tone(0.24), mask=wall)       # dark glass edge outlines the tube
-    field.paste(tone(0.78), mask=acid)
-    field.paste(tone(0.9), mask=core)
+    surface = -r * 0.15                                      # acid level, lower ~55 % is liquid
+    # Translucent glass: brighten what is behind it rather than painting over it.
+    glass = mask(rect(cx, cy, ang, gx0, gx1, -r, r))
+    lift = round(255 * 0.12 * (1 - depth))
+    field.paste(ImageChops.add(field, Image.new("L", field.size, lift)), mask=glass)
+    liquid = mask(rect(cx, cy, ang, gx0 + 0.3, gx1 - 0.3, surface, r - 0.45))
+    field.paste(tone(0.72), mask=liquid)
+    field.paste(tone(0.84), mask=mask(rect(cx, cy, ang, gx0 + 0.5, gx1 - 0.5, surface + 0.5, surface + 0.5 + r * 0.35)))
+    field.paste(tone(0.88), mask=mask(rect(cx, cy, ang, gx0 + 0.3, gx1 - 0.3, surface - 0.2, surface + 0.25)))
     bub = blank()
     d = ImageDraw.Draw(bub)
-    for _ in range(3):                                       # bubbles in the acid
-        bx, by = local(cx, cy, ang, rng.uniform(gx0 + 0.8, gx1 - 0.8), rng.uniform(-r * 0.45, r * 0.45))
+    for _ in range(3):                                       # bubbles rising in the acid
+        bx, by = local(cx, cy, ang, rng.uniform(gx0 + 0.8, gx1 - 0.8), rng.uniform(surface + 0.4, r - 0.8))
         br = rng.uniform(0.3, 0.5)
         d.ellipse(px([(bx - br, by - br), (bx + br, by + br)]), fill=255)
-    field.paste(tone(0.62), mask=ImageChops.multiply(bub, acid))
-    field.paste(tone(1.0), mask=spec)
-    # Metal caps at both ends: slightly wider than the glass, dark with a lit edge and a seam.
+    field.paste(tone(0.92), mask=ImageChops.multiply(bub, liquid))
+    # Lit glass edges: a bright upper edge and a dimmer lower edge.
+    field.paste(tone(0.9), mask=mask(rect(cx, cy, ang, gx0, gx1, -r, -r + 0.5)))
+    field.paste(tone(0.62), mask=mask(rect(cx, cy, ang, gx0, gx1, r - 0.5, r)))
+    # Steel caps at both ends, slightly wider than the glass; coloured from METAL later.
+    cr = r * 1.22
     for sign in (-1, 1):
         x_in, x_out = sign * (half - cap), sign * half
         lo, hi = min(x_in, x_out), max(x_in, x_out)
-        full = mask(rect(cx, cy, ang, lo, hi, -r * 1.22, r * 1.22))
-        body = ImageChops.multiply(mask(rect(cx, cy, ang, lo + 0.35, hi - 0.35, -r * 1.22 + 0.55, r * 1.22 - 0.35)), full)
+        full = mask(rect(cx, cy, ang, lo, hi, -cr, cr))
+        # Polished metal reads through hard value steps: a bright specular band
+        # right above a dark band, a mid body and a faint reflected light below.
+        hl = max(0.5, r * 0.3)
+        field.paste(tone(0.5), mask=full)
+        field.paste(tone(0.95), mask=mask(rect(cx, cy, ang, lo + 0.2, hi - 0.2, -cr + 0.25, -cr + 0.25 + hl)))
+        field.paste(tone(0.26), mask=mask(rect(cx, cy, ang, lo, hi, -cr + 0.25 + hl, -cr + 0.25 + hl * 1.8)))
+        field.paste(tone(0.2), mask=mask(rect(cx, cy, ang, lo, hi, cr - 0.9, cr - 0.35)))
+        field.paste(tone(0.55), mask=mask(rect(cx, cy, ang, lo + 0.2, hi - 0.2, cr - 0.35, cr)))
         seam_x = x_in + sign * cap * 0.4
-        seam = mask(rect(cx, cy, ang, seam_x - 0.3, seam_x + 0.3, -r * 1.22, r * 1.22))
-        shine = mask(rect(cx, cy, ang, lo + 0.4, hi - 0.4, -r * 1.22 + 0.55, -r * 1.22 + 0.55 + max(0.55, r * 0.28)))
-        field.paste(tone(0.7), mask=full)
-        field.paste(tone(0.12), mask=body)
-        field.paste(tone(0.06), mask=ImageChops.multiply(seam, body))
-        field.paste(tone(0.66), mask=ImageChops.multiply(shine, body))
+        field.paste(tone(0.16), mask=mask(rect(cx, cy, ang, seam_x - 0.3, seam_x + 0.3, -cr, cr)))
+        caps.paste(255, mask=full)
+
+
+def fume(d, cx, cy, heading, r, rng, value, width):
+    """A curling wisp of acid vapour drifting back and up from a vial."""
+    ln = 8 + 3 * r
+    phase, amp = rng.uniform(0, 2 * math.pi), rng.uniform(0.6, 1.2) * r * 0.6
+    start = -VIAL_LEN * r / 2 + rng.uniform(0, r)
+    pts = []
+    for i in range(25):
+        t = i / 24
+        x, y = local(cx, cy, heading, start - ln * t, amp * math.sin(phase + t * 7.5))
+        pts.append((x, y - t * t * 3.5))                    # vapour rises as it trails
+    d.line(px(pts), fill=value, width=width, joint="curve")
 
 
 def light_field(layout, rng):
@@ -128,58 +165,44 @@ def light_field(layout, rng):
     for y in range(base.height):
         for x in range(base.width):
             dd = math.hypot(x / S - gx, y / S - gy) / gr
-            p[x, y] = round(255 * (0.26 + 0.5 * math.exp(-dd * dd * 2.2)))
+            p[x, y] = round(255 * (0.24 + 0.3 * math.exp(-dd * dd * 2.2)))
     blot = Image.new("L", (6, 6))
     blot.putdata([rng.randrange(90, 166) for _ in range(36)])
     blot = blot.resize(base.size, Image.BICUBIC).filter(ImageFilter.GaussianBlur(10))
     base = ImageChops.add(base, blot, scale=1.0, offset=-128)
 
-    # Speed streaks along the travel direction(s).
+    # Faint motion streaks and a few acid droplets.
     streak = blank()
     d = ImageDraw.Draw(streak)
-    angles = layout["streak"]
-    for _ in range(40):
-        ang = angles[0] if len(angles) == 1 else rng.choice(angles) + rng.uniform(-3, 3)
-        if layout["muzzle"]:
-            mx, my, _ = layout["muzzle"]
-            r0 = rng.uniform(2, 22)
-            sx, sy = mx + math.cos(math.radians(ang)) * r0, my + math.sin(math.radians(ang)) * r0
-        else:
-            sx, sy = rng.uniform(-6, 30), rng.uniform(-2, 36)
-        d.line(px([local(sx, sy, ang, 0, 0), local(sx, sy, ang, rng.uniform(3, 12), 0)]),
-               fill=rng.randrange(50, 140), width=rng.randrange(S // 2, S + 2))
-    for _ in range(12):
-        x, y = rng.uniform(3, 31) * S, rng.uniform(1, 31) * S
-        d.rectangle([x, y, x + S - 1, y + S - 1], fill=rng.randrange(140, 210))
+    heading = layout["vials"][-1][4]
+    for _ in range(14):
+        sx, sy = rng.uniform(-4, 30), rng.uniform(0, 34)
+        d.line(px([local(sx, sy, heading, 0, 0), local(sx, sy, heading, rng.uniform(3, 9), 0)]),
+               fill=rng.randrange(40, 90), width=S // 2)
+    for _ in range(7):
+        x, y = rng.uniform(3, 30), rng.uniform(3, 30)
+        br = rng.uniform(0.4, 0.7)
+        d.ellipse(px([(x - br, y - br), (x + br, y + br)]), fill=rng.randrange(150, 210))
     streak = streak.filter(ImageFilter.GaussianBlur(1.5))
 
-    # Acid vapour trails and leaking droplets behind each vial, plus a glow around it.
-    trail = blank()
-    d = ImageDraw.Draw(trail)
-    for cx, cy, r, ang, heading in layout["vials"]:
-        tail = -VIAL_LEN * r / 2
-        ln = 7 + 3 * r
-        steps = 20
-        for i in range(steps):
-            t0, t1 = i / steps, (i + 1) / steps
-            w0, w1 = r * (0.3 + 0.6 * t0), r * (0.3 + 0.6 * t1)
-            x0, x1 = tail - ln * (1 - t0), tail - ln * (1 - t1)
-            d.polygon(px([local(cx, cy, heading, x0, -w0), local(cx, cy, heading, x1, -w1),
-                          local(cx, cy, heading, x1, w1), local(cx, cy, heading, x0, w0)]),
-                      fill=round(255 * (0.1 + 0.6 * t1 ** 1.5)))
-        for _ in range(4):
-            dx = tail - rng.uniform(1.5, ln * 0.8)
-            bx, by = local(cx, cy, heading, dx, rng.uniform(-r, r))
-            br = rng.uniform(0.45, 0.9)
-            d.ellipse(px([(bx - br, by - br), (bx + br, by + br)]), fill=210)
-        gl = VIAL_LEN * r / 2 + 1.5
-        d.polygon(px(rect(cx, cy, ang, -gl, gl, -r - 1.6, r + 1.6)), fill=105)
-    if layout["muzzle"]:
-        mx, my, mr = layout["muzzle"]
-        d.ellipse(px([(mx - mr, my - mr), (mx + mr, my + mr)]), fill=220)
-    trail = trail.filter(ImageFilter.GaussianBlur(S * 0.5))
+    # Fumes: soft wide wisps with a brighter thin core, curling behind each vial.
+    soft, core = blank(), blank()
+    ds, dc = ImageDraw.Draw(soft), ImageDraw.Draw(core)
+    for cx, cy, r, ang, hd in layout["vials"]:
+        for _ in range(2):
+            state = rng.getstate()
+            fume(ds, cx, cy, hd, r, rng, 175, round(S * (0.6 + 0.35 * r)))
+            rng.setstate(state)
+            fume(dc, cx, cy, hd, r, rng, 215, round(S * 0.5))
+        gl = VIAL_LEN * r / 2
+        ds.polygon(px(rect(cx, cy, ang, -gl, gl, -r - 1.2, r + 1.2)), fill=115)   # glow around the vial
+    if layout["splash"]:
+        sx, sy, sr = layout["splash"]
+        ds.ellipse(px([(sx - sr, sy - sr), (sx + sr, sy + sr)]), fill=200)
+    soft = soft.filter(ImageFilter.GaussianBlur(S * 0.9))
+    core = core.filter(ImageFilter.GaussianBlur(S * 0.25))
 
-    field = ImageChops.screen(ImageChops.screen(base, streak), trail)
+    field = ImageChops.screen(ImageChops.screen(ImageChops.screen(base, streak), soft), core)
 
     vig = blank()
     p = vig.load()
@@ -189,18 +212,31 @@ def light_field(layout, rng):
             p[x, y] = round(255 * (1 - 0.6 * max(0.0, e - 0.55) / 0.45))
     field = ImageChops.multiply(field, vig)
 
+    caps = blank()
     rmax = max(v[2] for v in layout["vials"])
     rmin = min(v[2] for v in layout["vials"])
     for cx, cy, r, ang, _ in layout["vials"]:
-        draw_vial(field, cx, cy, r, ang, rng, depth=(rmax - r) / (rmax - rmin))
-    return field
+        draw_vial(field, caps, cx, cy, r, ang, rng, depth=(rmax - r) / (rmax - rmin))
+    return field, caps
+
+
+def render(field, caps):
+    """Sharpen in light space, colour glass/acid from ACID and caps from METAL, quantize."""
+    light = field.resize((N, N), Image.BOX).filter(ImageFilter.UnsharpMask(radius=1, percent=110, threshold=0))
+
+    def colour(stops):
+        lut = [gmap(stops, i / 255) for i in range(256)]
+        return Image.merge("RGB", [light.point([c[k] for c in lut]) for k in range(3)])
+
+    out = Image.composite(colour(METAL), colour(ACID), caps.resize((N, N), Image.BOX))
+    out = out.quantize(colors=COLORS, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE)
+    return out.convert("RGBA")
 
 
 def main():
     icons = []
     for lay in EXPORTS:
-        field = light_field(LAYOUTS[lay], random.Random(NAME + lay))
-        master = render(field, GREEN, in_ramp=True)
+        master = render(*light_field(LAYOUTS[lay], random.Random(NAME + lay)))
         name = NAME + lay
         files = {}
         for s in (32, 64, 128):

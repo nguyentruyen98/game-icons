@@ -74,7 +74,7 @@ Mỗi pack có `32/`, `64/`, `128/` và một `manifest.json`. Lưu ý: bản 12
 |---|---|
 | Đạn, chuyển động nhanh | `skills:arcane-arrows`, `skills:searing-breakthrough`, `elements:shooting-stars`, `elements:firebolt` |
 | Sét, điện | `skills:electrify`, `skills:skeletal-lightning`, `elements:shock-ball` |
-| Acid, độc, bình | `alchemy:acidic-vial`, `alchemy:spirit-vial`, `elements:blight-smite`. `acidic-vial` dùng xanh ngả xanh ngọc, tối hơn icon acid hiện tại |
+| Acid, độc, bình | `alchemy:acidic-vial`, `alchemy:spirit-vial`, `elements:blight-smite`. Icon acid hiện tại đã vẽ theo các mẫu này |
 | Lửa, nổ | `elements:firebolt`, `elements:meteor-collide`, `skills:fire-barrier` |
 | Băng | `skills:frozen`, `elements:ice-spikes`, `elements:glacial-eruption` |
 | Khiên, giáp | `relics:crimson-shield`, `relics:gilded-helm` |
@@ -129,7 +129,7 @@ Các quy tắc này rút ra từ những lần duyệt icon:
 - **Không vẽ khẩu súng.** Icon chỉ thể hiện thứ súng bắn ra: đạn, tia, lọ.
 - **Không vẽ kẻ địch.** Hiệu ứng như "xuyên 6 mục tiêu" được gợi ý bằng chính hiệu ứng (6 điểm lóe trên tia sét).
 - **Hình vuông 32×32**, phủ kín, không có góc trong suốt.
-- **Một tông màu cho mỗi icon**, dải từ gần đen đến sáng.
+- **Một tông màu chính cho mỗi icon**, dải từ gần đen đến sáng. Dải có thể đổi sắc theo độ sáng như pack, ví dụ acid: tối thì xanh ngọc, sáng thì xanh chanh. Có thể thêm một màu phụ cho chi tiết vật liệu, ví dụ nắp thép của lọ acid, qua dải `METAL` trong `acid_icon.py`. Kim loại đọc ra nhờ dải phản quang gắt nằm sát dải tối.
 - **Không để chói:** phần sáng nhất nên dừng ở màu kem của tông đó thay vì trắng tinh. Độ sáng trung bình khoảng 0.5–0.7 là hợp với bộ (đo bằng `icon_stats.py`, xem số liệu pack ở mục Tham khảo).
 - **Chủ thể dễ đọc:**
   - Vật thể đặc (đạn) là bóng tối có viền sáng phía trên và một vệt phản quang mảnh.
@@ -149,7 +149,7 @@ Các quy tắc này rút ra từ những lần duyệt icon:
 | Sniper | `sniper-gold-scope`, `sniper-gold-closeup` | Phương án khác |
 | Súng tích điện (chuỗi sét) | `chain-lightning-arc-*`, `chain-lightning-strike-*` | **Đã chọn bố cục A (Arc) và C (Strike)**; màu chưa chốt giữa `-mustard` / `-honey` / `-citrine` (xem `preview-set.png`). Bản không hậu tố là vàng nhạt, bị chê chói |
 | Súng tích điện | `chain-lightning-nova` | Phương án khác |
-| Súng acid | `acid-vial-volley`, `acid-vial-fan`, `acid-vial-tumble` | 3 lọ to nhỏ theo luật xa gần; chưa chọn bố cục |
+| Súng acid | `acid-vial-volley`, `acid-vial-fan`, `acid-vial-tumble` | Vẽ lại theo `alchemy:acidic-vial`: nền xanh ngọc tối, thủy tinh trong, nắp thép, khói acid; 3 lọ to nhỏ theo luật xa gần; chưa chọn bố cục |
 
 ## Thêm icon mới
 
