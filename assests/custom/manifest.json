@@ -1,0 +1,222 @@
+{
+  "pack": {
+    "title": "Custom sci-fi upgrade icons",
+    "sizes": [
+      32,
+      64,
+      128
+    ],
+    "shape": "square",
+    "style_reference": "fantasy-pixel-icons-skills-free-v003 (style only, no pixels copied)",
+    "generator": "src/*_icon.py"
+  },
+  "icons": [
+    {
+      "id": "smg-rapid-fire",
+      "name": "smg-rapid-fire",
+      "files": {
+        "32": "32/smg-rapid-fire.png",
+        "64": "64/smg-rapid-fire.png",
+        "128": "128/smg-rapid-fire.png"
+      }
+    },
+    {
+      "id": "smg-rapid-fire-gold",
+      "name": "smg-rapid-fire-gold",
+      "files": {
+        "32": "32/smg-rapid-fire-gold.png",
+        "64": "64/smg-rapid-fire-gold.png",
+        "128": "128/smg-rapid-fire-gold.png"
+      }
+    },
+    {
+      "id": "smg-rapid-fire-gold-fan",
+      "name": "smg-rapid-fire-gold-fan",
+      "files": {
+        "32": "32/smg-rapid-fire-gold-fan.png",
+        "64": "64/smg-rapid-fire-gold-fan.png",
+        "128": "128/smg-rapid-fire-gold-fan.png"
+      }
+    },
+    {
+      "id": "smg-rapid-fire-gold-stream",
+      "name": "smg-rapid-fire-gold-stream",
+      "files": {
+        "32": "32/smg-rapid-fire-gold-stream.png",
+        "64": "64/smg-rapid-fire-gold-stream.png",
+        "128": "128/smg-rapid-fire-gold-stream.png"
+      }
+    },
+    {
+      "id": "smg-rapid-fire-gold-dive",
+      "name": "smg-rapid-fire-gold-dive",
+      "files": {
+        "32": "32/smg-rapid-fire-gold-dive.png",
+        "64": "64/smg-rapid-fire-gold-dive.png",
+        "128": "128/smg-rapid-fire-gold-dive.png"
+      }
+    },
+    {
+      "id": "smg-rapid-fire-gold-hail",
+      "name": "smg-rapid-fire-gold-hail",
+      "files": {
+        "32": "32/smg-rapid-fire-gold-hail.png",
+        "64": "64/smg-rapid-fire-gold-hail.png",
+        "128": "128/smg-rapid-fire-gold-hail.png"
+      }
+    },
+    {
+      "id": "smg-rapid-fire-taupe",
+      "name": "smg-rapid-fire-taupe",
+      "files": {
+        "32": "32/smg-rapid-fire-taupe.png",
+        "64": "64/smg-rapid-fire-taupe.png",
+        "128": "128/smg-rapid-fire-taupe.png"
+      }
+    },
+    {
+      "id": "smg-rapid-fire-taupe-fan",
+      "name": "smg-rapid-fire-taupe-fan",
+      "files": {
+        "32": "32/smg-rapid-fire-taupe-fan.png",
+        "64": "64/smg-rapid-fire-taupe-fan.png",
+        "128": "128/smg-rapid-fire-taupe-fan.png"
+      }
+    },
+    {
+      "id": "sniper-gold-shot",
+      "name": "sniper-gold-shot",
+      "files": {
+        "32": "32/sniper-gold-shot.png",
+        "64": "64/sniper-gold-shot.png",
+        "128": "128/sniper-gold-shot.png"
+      }
+    },
+    {
+      "id": "sniper-gold-scope",
+      "name": "sniper-gold-scope",
+      "files": {
+        "32": "32/sniper-gold-scope.png",
+        "64": "64/sniper-gold-scope.png",
+        "128": "128/sniper-gold-scope.png"
+      }
+    },
+    {
+      "id": "sniper-gold-closeup",
+      "name": "sniper-gold-closeup",
+      "files": {
+        "32": "32/sniper-gold-closeup.png",
+        "64": "64/sniper-gold-closeup.png",
+        "128": "128/sniper-gold-closeup.png"
+      }
+    },
+    {
+      "id": "chain-lightning-arc",
+      "name": "chain-lightning-arc",
+      "files": {
+        "32": "32/chain-lightning-arc.png",
+        "64": "64/chain-lightning-arc.png",
+        "128": "128/chain-lightning-arc.png"
+      }
+    },
+    {
+      "id": "chain-lightning-nova",
+      "name": "chain-lightning-nova",
+      "files": {
+        "32": "32/chain-lightning-nova.png",
+        "64": "64/chain-lightning-nova.png",
+        "128": "128/chain-lightning-nova.png"
+      }
+    },
+    {
+      "id": "chain-lightning-strike",
+      "name": "chain-lightning-strike",
+      "files": {
+        "32": "32/chain-lightning-strike.png",
+        "64": "64/chain-lightning-strike.png",
+        "128": "128/chain-lightning-strike.png"
+      }
+    },
+    {
+      "id": "chain-lightning-arc-mustard",
+      "name": "chain-lightning-arc-mustard",
+      "files": {
+        "32": "32/chain-lightning-arc-mustard.png",
+        "64": "64/chain-lightning-arc-mustard.png",
+        "128": "128/chain-lightning-arc-mustard.png"
+      }
+    },
+    {
+      "id": "chain-lightning-strike-mustard",
+      "name": "chain-lightning-strike-mustard",
+      "files": {
+        "32": "32/chain-lightning-strike-mustard.png",
+        "64": "64/chain-lightning-strike-mustard.png",
+        "128": "128/chain-lightning-strike-mustard.png"
+      }
+    },
+    {
+      "id": "chain-lightning-arc-honey",
+      "name": "chain-lightning-arc-honey",
+      "files": {
+        "32": "32/chain-lightning-arc-honey.png",
+        "64": "64/chain-lightning-arc-honey.png",
+        "128": "128/chain-lightning-arc-honey.png"
+      }
+    },
+    {
+      "id": "chain-lightning-strike-honey",
+      "name": "chain-lightning-strike-honey",
+      "files": {
+        "32": "32/chain-lightning-strike-honey.png",
+        "64": "64/chain-lightning-strike-honey.png",
+        "128": "128/chain-lightning-strike-honey.png"
+      }
+    },
+    {
+      "id": "chain-lightning-arc-citrine",
+      "name": "chain-lightning-arc-citrine",
+      "files": {
+        "32": "32/chain-lightning-arc-citrine.png",
+        "64": "64/chain-lightning-arc-citrine.png",
+        "128": "128/chain-lightning-arc-citrine.png"
+      }
+    },
+    {
+      "id": "chain-lightning-strike-citrine",
+      "name": "chain-lightning-strike-citrine",
+      "files": {
+        "32": "32/chain-lightning-strike-citrine.png",
+        "64": "64/chain-lightning-strike-citrine.png",
+        "128": "128/chain-lightning-strike-citrine.png"
+      }
+    },
+    {
+      "id": "acid-vial-volley",
+      "name": "acid-vial-volley",
+      "files": {
+        "32": "32/acid-vial-volley.png",
+        "64": "64/acid-vial-volley.png",
+        "128": "128/acid-vial-volley.png"
+      }
+    },
+    {
+      "id": "acid-vial-fan",
+      "name": "acid-vial-fan",
+      "files": {
+        "32": "32/acid-vial-fan.png",
+        "64": "64/acid-vial-fan.png",
+        "128": "128/acid-vial-fan.png"
+      }
+    },
+    {
+      "id": "acid-vial-tumble",
+      "name": "acid-vial-tumble",
+      "files": {
+        "32": "32/acid-vial-tumble.png",
+        "64": "64/acid-vial-tumble.png",
+        "128": "128/acid-vial-tumble.png"
+      }
+    }
+  ]
+}

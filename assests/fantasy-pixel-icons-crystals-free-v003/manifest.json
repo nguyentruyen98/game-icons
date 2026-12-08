@@ -1,0 +1,162 @@
+{
+  "generated_at_utc": "2026-11-03T18:48:56.260884+00:00",
+  "pack": {
+    "title": "Fantasy Pixel Icons",
+    "pack_key": "crystals",
+    "tier": "free",
+    "version": "v003",
+    "archive_name": "fantasy-pixel-icons-crystals-free-v003.zip",
+    "profile": "standard",
+    "sizes": [
+      32,
+      64,
+      128
+    ]
+  },
+  "icons": [
+    {
+      "id": "aqua-stone",
+      "name": "aqua-stone",
+      "files": {
+        "32": "32/aqua-stone.png",
+        "64": "64/aqua-stone.png",
+        "128": "128/aqua-stone.png"
+      }
+    },
+    {
+      "id": "charm-stone",
+      "name": "charm-stone",
+      "files": {
+        "32": "32/charm-stone.png",
+        "64": "64/charm-stone.png",
+        "128": "128/charm-stone.png"
+      }
+    },
+    {
+      "id": "clear-gem",
+      "name": "clear-gem",
+      "files": {
+        "32": "32/clear-gem.png",
+        "64": "64/clear-gem.png",
+        "128": "128/clear-gem.png"
+      }
+    },
+    {
+      "id": "cold-starfish",
+      "name": "cold-starfish",
+      "files": {
+        "32": "32/cold-starfish.png",
+        "64": "64/cold-starfish.png",
+        "128": "128/cold-starfish.png"
+      }
+    },
+    {
+      "id": "crescent-stone",
+      "name": "crescent-stone",
+      "files": {
+        "32": "32/crescent-stone.png",
+        "64": "64/crescent-stone.png",
+        "128": "128/crescent-stone.png"
+      }
+    },
+    {
+      "id": "diamond",
+      "name": "diamond",
+      "files": {
+        "32": "32/diamond.png",
+        "64": "64/diamond.png",
+        "128": "128/diamond.png"
+      }
+    },
+    {
+      "id": "ember-crystal",
+      "name": "ember-crystal",
+      "files": {
+        "32": "32/ember-crystal.png",
+        "64": "64/ember-crystal.png",
+        "128": "128/ember-crystal.png"
+      }
+    },
+    {
+      "id": "heart-stone",
+      "name": "heart-stone",
+      "files": {
+        "32": "32/heart-stone.png",
+        "64": "64/heart-stone.png",
+        "128": "128/heart-stone.png"
+      }
+    },
+    {
+      "id": "impact-stone",
+      "name": "impact-stone",
+      "files": {
+        "32": "32/impact-stone.png",
+        "64": "64/impact-stone.png",
+        "128": "128/impact-stone.png"
+      }
+    },
+    {
+      "id": "jade-shard",
+      "name": "jade-shard",
+      "files": {
+        "32": "32/jade-shard.png",
+        "64": "64/jade-shard.png",
+        "128": "128/jade-shard.png"
+      }
+    },
+    {
+      "id": "polyfire",
+      "name": "polyfire",
+      "files": {
+        "32": "32/polyfire.png",
+        "64": "64/polyfire.png",
+        "128": "128/polyfire.png"
+      }
+    },
+    {
+      "id": "rainbow-rocks",
+      "name": "rainbow-rocks",
+      "files": {
+        "32": "32/rainbow-rocks.png",
+        "64": "64/rainbow-rocks.png",
+        "128": "128/rainbow-rocks.png"
+      }
+    },
+    {
+      "id": "ruby",
+      "name": "ruby",
+      "files": {
+        "32": "32/ruby.png",
+        "64": "64/ruby.png",
+        "128": "128/ruby.png"
+      }
+    },
+    {
+      "id": "soul-stone",
+      "name": "soul-stone",
+      "files": {
+        "32": "32/soul-stone.png",
+        "64": "64/soul-stone.png",
+        "128": "128/soul-stone.png"
+      }
+    },
+    {
+      "id": "thunder-stone",
+      "name": "thunder-stone",
+      "files": {
+        "32": "32/thunder-stone.png",
+        "64": "64/thunder-stone.png",
+        "128": "128/thunder-stone.png"
+      }
+    },
+    {
+      "id": "zephyr",
+      "name": "zephyr",
+      "files": {
+        "32": "32/zephyr.png",
+        "64": "64/zephyr.png",
+        "128": "128/zephyr.png"
+      }
+    }
+  ]
+}

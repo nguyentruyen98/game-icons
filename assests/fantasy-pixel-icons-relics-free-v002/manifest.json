@@ -1,0 +1,162 @@
+{
+  "generated_at_utc": "2026-11-04T11:28:12.864433+00:00",
+  "pack": {
+    "title": "Fantasy Pixel Icons",
+    "pack_key": "relics",
+    "tier": "free",
+    "version": "v002",
+    "archive_name": "fantasy-pixel-icons-relics-free-v002.zip",
+    "profile": "standard",
+    "sizes": [
+      32,
+      64,
+      128
+    ]
+  },
+  "icons": [
+    {
+      "id": "anointed-crown",
+      "name": "anointed-crown",
+      "files": {
+        "32": "32/anointed-crown.png",
+        "64": "64/anointed-crown.png",
+        "128": "128/anointed-crown.png"
+      }
+    },
+    {
+      "id": "arcane-tablet",
+      "name": "arcane-tablet",
+      "files": {
+        "32": "32/arcane-tablet.png",
+        "64": "64/arcane-tablet.png",
+        "128": "128/arcane-tablet.png"
+      }
+    },
+    {
+      "id": "beacon-staff",
+      "name": "beacon-staff",
+      "files": {
+        "32": "32/beacon-staff.png",
+        "64": "64/beacon-staff.png",
+        "128": "128/beacon-staff.png"
+      }
+    },
+    {
+      "id": "crimson-shield",
+      "name": "crimson-shield",
+      "files": {
+        "32": "32/crimson-shield.png",
+        "64": "64/crimson-shield.png",
+        "128": "128/crimson-shield.png"
+      }
+    },
+    {
+      "id": "firefly-lantern",
+      "name": "firefly-lantern",
+      "files": {
+        "32": "32/firefly-lantern.png",
+        "64": "64/firefly-lantern.png",
+        "128": "128/firefly-lantern.png"
+      }
+    },
+    {
+      "id": "ghastly-flask",
+      "name": "ghastly-flask",
+      "files": {
+        "32": "32/ghastly-flask.png",
+        "64": "64/ghastly-flask.png",
+        "128": "128/ghastly-flask.png"
+      }
+    },
+    {
+      "id": "gilded-helm",
+      "name": "gilded-helm",
+      "files": {
+        "32": "32/gilded-helm.png",
+        "64": "64/gilded-helm.png",
+        "128": "128/gilded-helm.png"
+      }
+    },
+    {
+      "id": "glacial-war-axe",
+      "name": "glacial-war-axe",
+      "files": {
+        "32": "32/glacial-war-axe.png",
+        "64": "64/glacial-war-axe.png",
+        "128": "128/glacial-war-axe.png"
+      }
+    },
+    {
+      "id": "golem-ring",
+      "name": "golem-ring",
+      "files": {
+        "32": "32/golem-ring.png",
+        "64": "64/golem-ring.png",
+        "128": "128/golem-ring.png"
+      }
+    },
+    {
+      "id": "ironbriar-band",
+      "name": "ironbriar-band",
+      "files": {
+        "32": "32/ironbriar-band.png",
+        "64": "64/ironbriar-band.png",
+        "128": "128/ironbriar-band.png"
+      }
+    },
+    {
+      "id": "malachite-amulet",
+      "name": "malachite-amulet",
+      "files": {
+        "32": "32/malachite-amulet.png",
+        "64": "64/malachite-amulet.png",
+        "128": "128/malachite-amulet.png"
+      }
+    },
+    {
+      "id": "phoenix-charm",
+      "name": "phoenix-charm",
+      "files": {
+        "32": "32/phoenix-charm.png",
+        "64": "64/phoenix-charm.png",
+        "128": "128/phoenix-charm.png"
+      }
+    },
+    {
+      "id": "pristine-dagger",
+      "name": "pristine-dagger",
+      "files": {
+        "32": "32/pristine-dagger.png",
+        "64": "64/pristine-dagger.png",
+        "128": "128/pristine-dagger.png"
+      }
+    },
+    {
+      "id": "radiant-bell",
+      "name": "radiant-bell",
+      "files": {
+        "32": "32/radiant-bell.png",
+        "64": "64/radiant-bell.png",
+        "128": "128/radiant-bell.png"
+      }
+    },
+    {
+      "id": "temporal-hourglass",
+      "name": "temporal-hourglass",
+      "files": {
+        "32": "32/temporal-hourglass.png",
+        "64": "64/temporal-hourglass.png",
+        "128": "128/temporal-hourglass.png"
+      }
+    },
+    {
+      "id": "wraithwood-orb",
+      "name": "wraithwood-orb",
+      "files": {
+        "32": "32/wraithwood-orb.png",
+        "64": "64/wraithwood-orb.png",
+        "128": "128/wraithwood-orb.png"
+      }
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "generated_at_utc": "2026-11-04T15:29:40.474015+00:00",
+  "pack": {
+    "title": "Fantasy Pixel Icons",
+    "pack_key": "creatures",
+    "tier": "free",
+    "version": "v001",
+    "archive_name": "fantasy-pixel-icons-creatures-free-v001.zip",
+    "profile": "standard",
+    "sizes": [
+      32,
+      64,
+      128
+    ]
+  },
+  "icons": [
+    {
+      "id": "arcane-catbat",
+      "name": "arcane-catbat",
+      "files": {
+        "32": "32/arcane-catbat.png",
+        "64": "64/arcane-catbat.png",
+        "128": "128/arcane-catbat.png"
+      }
+    },
+    {
+      "id": "crimson-drake",
+      "name": "crimson-drake",
+      "files": {
+        "32": "32/crimson-drake.png",
+        "64": "64/crimson-drake.png",
+        "128": "128/crimson-drake.png"
+      }
+    },
+    {
+      "id": "goldeneye-feline",
+      "name": "goldeneye-feline",
+      "files": {
+        "32": "32/goldeneye-feline.png",
+        "64": "64/goldeneye-feline.png",
+        "128": "128/goldeneye-feline.png"
+      }
+    },
+    {
+      "id": "goldgaze-owl",
+      "name": "goldgaze-owl",
+      "files": {
+        "32": "32/goldgaze-owl.png",
+        "64": "64/goldgaze-owl.png",
+        "128": "128/goldgaze-owl.png"
+      }
+    },
+    {
+      "id": "goldmoon-hound",
+      "name": "goldmoon-hound",
+      "files": {
+        "32": "32/goldmoon-hound.png",
+        "64": "64/goldmoon-hound.png",
+        "128": "128/goldmoon-hound.png"
+      }
+    },
+    {
+      "id": "honeytail-puppy",
+      "name": "honeytail-puppy",
+      "files": {
+        "32": "32/honeytail-puppy.png",
+        "64": "64/honeytail-puppy.png",
+        "128": "128/honeytail-puppy.png"
+      }
+    },
+    {
+      "id": "jadewing-dragonfly",
+      "name": "jadewing-dragonfly",
+      "files": {
+        "32": "32/jadewing-dragonfly.png",
+        "64": "64/jadewing-dragonfly.png",
+        "128": "128/jadewing-dragonfly.png"
+      }
+    },
+    {
+      "id": "lightning-stag",
+      "name": "lightning-stag",
+      "files": {
+        "32": "32/lightning-stag.png",
+        "64": "64/lightning-stag.png",
+        "128": "128/lightning-stag.png"
+      }
+    },
+    {
+      "id": "marshpool-frog",
+      "name": "marshpool-frog",
+      "files": {
+        "32": "32/marshpool-frog.png",
+        "64": "64/marshpool-frog.png",
+        "128": "128/marshpool-frog.png"
+      }
+    },
+    {
+      "id": "moonlight-unicorn",
+      "name": "moonlight-unicorn",
+      "files": {
+        "32": "32/moonlight-unicorn.png",
+        "64": "64/moonlight-unicorn.png",
+        "128": "128/moonlight-unicorn.png"
+      }
+    },
+    {
+      "id": "runeeye-raven",
+      "name": "runeeye-raven",
+      "files": {
+        "32": "32/runeeye-raven.png",
+        "64": "64/runeeye-raven.png",
+        "128": "128/runeeye-raven.png"
+      }
+    },
+    {
+      "id": "soulmist-wolf",
+      "name": "soulmist-wolf",
+      "files": {
+        "32": "32/soulmist-wolf.png",
+        "64": "64/soulmist-wolf.png",
+        "128": "128/soulmist-wolf.png"
+      }
+    },
+    {
+      "id": "spirit-cat",
+      "name": "spirit-cat",
+      "files": {
+        "32": "32/spirit-cat.png",
+        "64": "64/spirit-cat.png",
+        "128": "128/spirit-cat.png"
+      }
+    },
+    {
+      "id": "sunfire-phoenix",
+      "name": "sunfire-phoenix",
+      "files": {
+        "32": "32/sunfire-phoenix.png",
+        "64": "64/sunfire-phoenix.png",
+        "128": "128/sunfire-phoenix.png"
+      }
+    },
+    {
+      "id": "sunsoul-stag",
+      "name": "sunsoul-stag",
+      "files": {
+        "32": "32/sunsoul-stag.png",
+        "64": "64/sunsoul-stag.png",
+        "128": "128/sunsoul-stag.png"
+      }
+    },
+    {
+      "id": "sunstripe-tiger",
+      "name": "sunstripe-tiger",
+      "files": {
+        "32": "32/sunstripe-tiger.png",
+        "64": "64/sunstripe-tiger.png",
+        "128": "128/sunstripe-tiger.png"
+      }
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "generated_at_utc": "2026-11-21T18:28:10.344848+00:00",
+  "pack": {
+    "title": "Fantasy Pixel Icons",
+    "pack_key": "elements",
+    "tier": "free",
+    "version": "v005",
+    "archive_name": "fantasy-pixel-icons-elements-free-v005.zip",
+    "profile": "standard",
+    "sizes": [
+      32,
+      64,
+      128
+    ]
+  },
+  "icons": [
+    {
+      "id": "aether-comet",
+      "name": "aether-comet",
+      "files": {
+        "32": "32/aether-comet.png",
+        "64": "64/aether-comet.png",
+        "128": "128/aether-comet.png"
+      }
+    },
+    {
+      "id": "aether-spring",
+      "name": "aether-spring",
+      "files": {
+        "32": "32/aether-spring.png",
+        "64": "64/aether-spring.png",
+        "128": "128/aether-spring.png"
+      }
+    },
+    {
+      "id": "blessed-orb",
+      "name": "blessed-orb",
+      "files": {
+        "32": "32/blessed-orb.png",
+        "64": "64/blessed-orb.png",
+        "128": "128/blessed-orb.png"
+      }
+    },
+    {
+      "id": "blight-smite",
+      "name": "blight-smite",
+      "files": {
+        "32": "32/blight-smite.png",
+        "64": "64/blight-smite.png",
+        "128": "128/blight-smite.png"
+      }
+    },
+    {
+      "id": "corrosive-greatsword",
+      "name": "corrosive-greatsword",
+      "files": {
+        "32": "32/corrosive-greatsword.png",
+        "64": "64/corrosive-greatsword.png",
+        "128": "128/corrosive-greatsword.png"
+      }
+    },
+    {
+      "id": "crimson-pulse",
+      "name": "crimson-pulse",
+      "files": {
+        "32": "32/crimson-pulse.png",
+        "64": "64/crimson-pulse.png",
+        "128": "128/crimson-pulse.png"
+      }
+    },
+    {
+      "id": "crimson-vortex",
+      "name": "crimson-vortex",
+      "files": {
+        "32": "32/crimson-vortex.png",
+        "64": "64/crimson-vortex.png",
+        "128": "128/crimson-vortex.png"
+      }
+    },
+    {
+      "id": "cyclone-ward",
+      "name": "cyclone-ward",
+      "files": {
+        "32": "32/cyclone-ward.png",
+        "64": "64/cyclone-ward.png",
+        "128": "128/cyclone-ward.png"
+      }
+    },
+    {
+      "id": "dark-bolt",
+      "name": "dark-bolt",
+      "files": {
+        "32": "32/dark-bolt.png",
+        "64": "64/dark-bolt.png",
+        "128": "128/dark-bolt.png"
+      }
+    },
+    {
+      "id": "dualstar",
+      "name": "dualstar",
+      "files": {
+        "32": "32/dualstar.png",
+        "64": "64/dualstar.png",
+        "128": "128/dualstar.png"
+      }
+    },
+    {
+      "id": "earth-spike",
+      "name": "earth-spike",
+      "files": {
+        "32": "32/earth-spike.png",
+        "64": "64/earth-spike.png",
+        "128": "128/earth-spike.png"
+      }
+    },
+    {
+      "id": "emberwheel",
+      "name": "emberwheel",
+      "files": {
+        "32": "32/emberwheel.png",
+        "64": "64/emberwheel.png",
+        "128": "128/emberwheel.png"
+      }
+    },
+    {
+      "id": "eye-of-dawn",
+      "name": "eye-of-dawn",
+      "files": {
+        "32": "32/eye-of-dawn.png",
+        "64": "64/eye-of-dawn.png",
+        "128": "128/eye-of-dawn.png"
+      }
+    },
+    {
+      "id": "firebolt",
+      "name": "firebolt",
+      "files": {
+        "32": "32/firebolt.png",
+        "64": "64/firebolt.png",
+        "128": "128/firebolt.png"
+      }
+    },
+    {
+      "id": "frostflame-confluence",
+      "name": "frostflame-confluence",
+      "files": {
+        "32": "32/frostflame-confluence.png",
+        "64": "64/frostflame-confluence.png",
+        "128": "128/frostflame-confluence.png"
+      }
+    },
+    {
+      "id": "frozen-skyspikes",
+      "name": "frozen-skyspikes",
+      "files": {
+        "32": "32/frozen-skyspikes.png",
+        "64": "64/frozen-skyspikes.png",
+        "128": "128/frozen-skyspikes.png"
+      }
+    },
+    {
+      "id": "glacial-eruption",
+      "name": "glacial-eruption",
+      "files": {
+        "32": "32/glacial-eruption.png",
+        "64": "64/glacial-eruption.png",
+        "128": "128/glacial-eruption.png"
+      }
+    },
+    {
+      "id": "holy-flare",
+      "name": "holy-flare",
+      "files": {
+        "32": "32/holy-flare.png",
+        "64": "64/holy-flare.png",
+        "128": "128/holy-flare.png"
+      }
+    },
+    {
+      "id": "ice-spikes",
+      "name": "ice-spikes",
+      "files": {
+        "32": "32/ice-spikes.png",
+        "64": "64/ice-spikes.png",
+        "128": "128/ice-spikes.png"
+      }
+    },
+    {
+      "id": "light-beam",
+      "name": "light-beam",
+      "files": {
+        "32": "32/light-beam.png",
+        "64": "64/light-beam.png",
+        "128": "128/light-beam.png"
+      }
+    },
+    {
+      "id": "magma-worldroot",
+      "name": "magma-worldroot",
+      "files": {
+        "32": "32/magma-worldroot.png",
+        "64": "64/magma-worldroot.png",
+        "128": "128/magma-worldroot.png"
+      }
+    },
+    {
+      "id": "meteor-collide",
+      "name": "meteor-collide",
+      "files": {
+        "32": "32/meteor-collide.png",
+        "64": "64/meteor-collide.png",
+        "128": "128/meteor-collide.png"
+      }
+    },
+    {
+      "id": "nature-heal",
+      "name": "nature-heal",
+      "files": {
+        "32": "32/nature-heal.png",
+        "64": "64/nature-heal.png",
+        "128": "128/nature-heal.png"
+      }
+    },
+    {
+      "id": "shock-ball",
+      "name": "shock-ball",
+      "files": {
+        "32": "32/shock-ball.png",
+        "64": "64/shock-ball.png",
+        "128": "128/shock-ball.png"
+      }
+    },
+    {
+      "id": "shooting-stars",
+      "name": "shooting-stars",
+      "files": {
+        "32": "32/shooting-stars.png",
+        "64": "64/shooting-stars.png",
+        "128": "128/shooting-stars.png"
+      }
+    },
+    {
+      "id": "sunward",
+      "name": "sunward",
+      "files": {
+        "32": "32/sunward.png",
+        "64": "64/sunward.png",
+        "128": "128/sunward.png"
+      }
+    },
+    {
+      "id": "tornado",
+      "name": "tornado",
+      "files": {
+        "32": "32/tornado.png",
+        "64": "64/tornado.png",
+        "128": "128/tornado.png"
+      }
+    },
+    {
+      "id": "verdant-cycle",
+      "name": "verdant-cycle",
+      "files": {
+        "32": "32/verdant-cycle.png",
+        "64": "64/verdant-cycle.png",
+        "128": "128/verdant-cycle.png"
+      }
+    },
+    {
+      "id": "vineshade",
+      "name": "vineshade",
+      "files": {
+        "32": "32/vineshade.png",
+        "64": "64/vineshade.png",
+        "128": "128/vineshade.png"
+      }
+    },
+    {
+      "id": "void-lance",
+      "name": "void-lance",
+      "files": {
+        "32": "32/void-lance.png",
+        "64": "64/void-lance.png",
+        "128": "128/void-lance.png"
+      }
+    },
+    {
+      "id": "warp",
+      "name": "warp",
+      "files": {
+        "32": "32/warp.png",
+        "64": "64/warp.png",
+        "128": "128/warp.png"
+      }
+    },
+    {
+      "id": "winterlight-crossfire",
+      "name": "winterlight-crossfire",
+      "files": {
+        "32": "32/winterlight-crossfire.png",
+        "64": "64/winterlight-crossfire.png",
+        "128": "128/winterlight-crossfire.png"
+      }
+    }
+  ]
+}

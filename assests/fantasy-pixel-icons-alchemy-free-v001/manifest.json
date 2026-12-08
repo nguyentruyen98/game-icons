@@ -1,0 +1,162 @@
+{
+  "generated_at_utc": "2026-11-03T12:22:33.281982+00:00",
+  "pack": {
+    "title": "Fantasy Pixel Icons",
+    "pack_key": "alchemy",
+    "tier": "free",
+    "version": "v001",
+    "archive_name": "fantasy-pixel-icons-alchemy-free-v001.zip",
+    "profile": "standard",
+    "sizes": [
+      32,
+      64,
+      128
+    ]
+  },
+  "icons": [
+    {
+      "id": "acidic-vial",
+      "name": "acidic-vial",
+      "files": {
+        "32": "32/acidic-vial.png",
+        "64": "64/acidic-vial.png",
+        "128": "128/acidic-vial.png"
+      }
+    },
+    {
+      "id": "arcane-elixir",
+      "name": "arcane-elixir",
+      "files": {
+        "32": "32/arcane-elixir.png",
+        "64": "64/arcane-elixir.png",
+        "128": "128/arcane-elixir.png"
+      }
+    },
+    {
+      "id": "earth-acorn",
+      "name": "earth-acorn",
+      "files": {
+        "32": "32/earth-acorn.png",
+        "64": "64/earth-acorn.png",
+        "128": "128/earth-acorn.png"
+      }
+    },
+    {
+      "id": "golden-kale",
+      "name": "golden-kale",
+      "files": {
+        "32": "32/golden-kale.png",
+        "64": "64/golden-kale.png",
+        "128": "128/golden-kale.png"
+      }
+    },
+    {
+      "id": "healing-herb",
+      "name": "healing-herb",
+      "files": {
+        "32": "32/healing-herb.png",
+        "64": "64/healing-herb.png",
+        "128": "128/healing-herb.png"
+      }
+    },
+    {
+      "id": "heartlight-potion",
+      "name": "heartlight-potion",
+      "files": {
+        "32": "32/heartlight-potion.png",
+        "64": "64/heartlight-potion.png",
+        "128": "128/heartlight-potion.png"
+      }
+    },
+    {
+      "id": "icicle-mushroom",
+      "name": "icicle-mushroom",
+      "files": {
+        "32": "32/icicle-mushroom.png",
+        "64": "64/icicle-mushroom.png",
+        "128": "128/icicle-mushroom.png"
+      }
+    },
+    {
+      "id": "midnight-shroom",
+      "name": "midnight-shroom",
+      "files": {
+        "32": "32/midnight-shroom.png",
+        "64": "64/midnight-shroom.png",
+        "128": "128/midnight-shroom.png"
+      }
+    },
+    {
+      "id": "rage-potion",
+      "name": "rage-potion",
+      "files": {
+        "32": "32/rage-potion.png",
+        "64": "64/rage-potion.png",
+        "128": "128/rage-potion.png"
+      }
+    },
+    {
+      "id": "snowflake-lotus",
+      "name": "snowflake-lotus",
+      "files": {
+        "32": "32/snowflake-lotus.png",
+        "64": "64/snowflake-lotus.png",
+        "128": "128/snowflake-lotus.png"
+      }
+    },
+    {
+      "id": "spirit-vial",
+      "name": "spirit-vial",
+      "files": {
+        "32": "32/spirit-vial.png",
+        "64": "64/spirit-vial.png",
+        "128": "128/spirit-vial.png"
+      }
+    },
+    {
+      "id": "sunburst-rose",
+      "name": "sunburst-rose",
+      "files": {
+        "32": "32/sunburst-rose.png",
+        "64": "64/sunburst-rose.png",
+        "128": "128/sunburst-rose.png"
+      }
+    },
+    {
+      "id": "sunflare-mushroom",
+      "name": "sunflare-mushroom",
+      "files": {
+        "32": "32/sunflare-mushroom.png",
+        "64": "64/sunflare-mushroom.png",
+        "128": "128/sunflare-mushroom.png"
+      }
+    },
+    {
+      "id": "thornfire-rose",
+      "name": "thornfire-rose",
+      "files": {
+        "32": "32/thornfire-rose.png",
+        "64": "64/thornfire-rose.png",
+        "128": "128/thornfire-rose.png"
+      }
+    },
+    {
+      "id": "verdant-bonsai",
+      "name": "verdant-bonsai",
+      "files": {
+        "32": "32/verdant-bonsai.png",
+        "64": "64/verdant-bonsai.png",
+        "128": "128/verdant-bonsai.png"
+      }
+    },
+    {
+      "id": "winterberry",
+      "name": "winterberry",
+      "files": {
+        "32": "32/winterberry.png",
+        "64": "64/winterberry.png",
+        "128": "128/winterberry.png"
+      }
+    }
+  ]
+}
